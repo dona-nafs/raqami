@@ -1,0 +1,24 @@
+/* lessons read as one continuous page: grouped sections, small index, readable text */
+.psy-read { max-width: 70ch; margin: 0 auto; }
+.psy-read-index { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 6px; padding: 12px; border: 1px solid var(--psy-line); border-radius: 14px; background: rgba(215,178,118,.05); }
+.psy-read-jump { min-height: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--psy-line); background: transparent; color: var(--psy-ink); font: inherit; font-family: var(--psy-sans); font-size: 13px; cursor: pointer; }
+.psy-read-jump:hover, .psy-read-jump:focus-visible { border-color: var(--psy-gold); color: var(--psy-gold); }
+.psy-read-group { scroll-margin-top: 16px; }
+.psy-read-head { padding: 4px 0 2px; }
+.psy-read-label { margin: 0; font-size: 12px; letter-spacing: .08em; color: var(--psy-gold); }
+.psy-read-title { margin: 4px 0 0; font-family: var(--psy-serif); font-weight: 700; font-size: 24px; line-height: 1.4; }
+.psy-read-open { margin: 6px 0 0; font-size: 13px; line-height: 1.8; color: var(--psy-mute); }
+.psy-read-lesson { padding: 20px 0 10px; border-top: 1px solid rgba(215,178,118,.16); scroll-margin-top: 16px; }
+.psy-read-group .psy-read-lesson:first-of-type { border-top: 0; padding-top: 14px; }
+.psy-read-lesson-title { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 10px; font-family: var(--psy-serif); font-weight: 700; font-size: 20px; line-height: 1.55; }
+.psy-read-num { flex: 0 0 auto; min-width: 24px; color: var(--psy-gold); font-size: 14px; line-height: 2; }
+.psy-read-body .file-p { margin: 0 0 12px; font-size: 15.5px; line-height: 2.05; }
+.psy-read-body .file-p:last-child { margin-bottom: 0; }
+.psy-read-sep { margin: 28px 0 12px; }
+@media (max-width: 560px) {
+  .psy-read-title { font-size: 21px; }
+  .psy-read-lesson-title { font-size: 18.5px; }
+  .psy-read-body .file-p { font-size: 16px; line-height: 2.05; }
+  .psy-read-index { gap: 6px; padding: 10px; }
+  .psy-read-jump { min-height: 36px; font-size: 12px; padding: 0 10px; }
+}
