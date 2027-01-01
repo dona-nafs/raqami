@@ -14,6 +14,7 @@
 .psy-read-num { flex: 0 0 auto; min-width: 24px; color: var(--psy-gold); font-size: 14px; line-height: 2; }
 .psy-read-body .file-p { margin: 0 0 12px; font-size: 15.5px; line-height: 2.05; }
 .psy-read-body .file-p:last-child { margin-bottom: 0; }
+.psy-read .file-p bdi, .psy-read-body bdi { white-space: normal; overflow-wrap: break-word; }
 .psy-read-sep { margin: 28px 0 12px; }
 @media (max-width: 560px) {
   .psy-read-title { font-size: 21px; }
